@@ -1,6 +1,7 @@
 # Template: copy to the root of a new app, replace every <placeholder>, then run 'dart run package_rename'.
-#   <AppName>: display name, e.g. DirRelay
-#   <appname>: lowercase, no spaces, e.g. dirrelay
+#   <AppName>: display name, e.g. Idre
+#   <appname>: lowercase, no spaces, e.g. idre
+#   <description>: description of the app, e.g. "A cool app made with Flutter."
 #   <year>: copyright year, e.g. 2026
 #
 # Rule used here: "Idre" (capital I) wherever a PERSON reads the name (icon label, window title, PWA name);

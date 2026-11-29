@@ -1,4 +1,4 @@
-# Template: copy to the root of a new app, put the icons below in assets/icons/ and replace every "#090d0b"
+# Template: copy to the root of a new app, put the icons below in assets/icons/ and replace every "#RRGGBB"
 # with the background color of the new icon, then run:
 #
 #   dart run flutter_launcher_icons
@@ -61,7 +61,7 @@ flutter_launcher_icons:
   windows:
     generate: true
     image_path: "assets/icons/icon_Win.png"
-    icon_size: 256
+    icon_size: 256 # min:48, max:256, default: 48
 
   # ---------------------------------------------------------------- macOS
   macos:

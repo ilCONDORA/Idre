@@ -10,11 +10,13 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.11.1
+  cupertino_icons: ^2.0.0 # Font for CupertinoIcons, used by cupertino_ui (a dependency of material_ui)
   #---- Base packages for core functionalities
   bloc: ^9.2.1 # Core dart state management package for BLoC pattern
   meta: ^1.19.0 # Provides annotations for static analysis and code generation
   flutter_bloc: ^9.1.1 # State management with BLoC pattern
   hydrated_bloc: ^11.0.0 # Persistent state management with BLoC
+  equatable: ^3.0.0 # Value equality for bloc states and models, so identical states are not emitted twice
   path_provider: ^2.1.6 # Access to commonly used locations on the filesystem (hydrated_bloc storage)
   go_router: ^18.1.4
   #- Internationalization and localization packages
