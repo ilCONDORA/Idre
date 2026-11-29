@@ -183,11 +183,11 @@ packages:
     dependency: "direct main"
     description:
       path: condora_uicomponents
-      ref: "v1.1.0"
-      resolved-ref: "870ef23286142691ebf04c72e3378f9fe35431ec"
+      ref: "v2.0.0"
+      resolved-ref: cc1a6c69b1c46d664273111587ca4a97cbdabc76
       url: "https://github.com/ilCONDORA/condora_flutter_ecosystem.git"
     source: git
-    version: "1.0.0"
+    version: "2.0.0"
   convert:
     dependency: transitive
     description:

@@ -39,7 +39,7 @@ dependencies:
     git:
       url: https://github.com/ilCONDORA/condora_flutter_ecosystem.git
       path: condora_uicomponents
-      ref: v1.1.0
+      ref: v2.0.0
   condora_foundation:
     git:
       url: https://github.com/ilCONDORA/condora_flutter_ecosystem.git
