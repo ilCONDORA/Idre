@@ -26,6 +26,16 @@ abstract final class IdreThemes {
   /// Dark theme.
   static final ThemeData dark = _buildThemeData(IdreColorSchemes.dark);
 
+  /// Dark theme with a pure black background, for OLED screens: black pixels are turned off.
+  ///
+  /// Only `surface` changes; cards, sheets and dialogs keep their `surfaceContainer*` greys, so they stay visible
+  /// on the black page.
+  ///
+  /// It is built with [_buildThemeData] and not with `dark.copyWith(colorScheme: ...)`: `copyWith` replaces only
+  /// the color scheme, while the values [_buildThemeData] derived from `surface` (such as
+  /// `scaffoldBackgroundColor` and the app bar color) would keep the old grey.
+  static final ThemeData darkPureBlack = _buildThemeData(IdreColorSchemes.dark.copyWith(surface: Colors.black));
+
   /// Wraps [colorScheme] in a [ThemeData] with the few component tweaks Idre wants.
   ///
   /// Most widgets already pick the right roles by themselves (for example a selected

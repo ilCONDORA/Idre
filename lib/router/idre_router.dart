@@ -1,4 +1,5 @@
 import 'package:go_router/go_router.dart';
+import 'package:idre/features/settings/presentation/screens/settings_screen.dart';
 import 'package:idre/showcase/idre_brand_showcase_page.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,7 +15,7 @@ abstract final class IdreRouter {
     routes: [
       GoRoute(
         path: '/',
-        builder: (BuildContext context, GoRouterState state) => Scaffold(
+        builder: (context, state) => Scaffold(
           body: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -24,6 +25,10 @@ abstract final class IdreRouter {
                   onPressed: () => context.push('/brand-showcase'),
                   child: const Text('Go to brand showcase'),
                 ),
+                ElevatedButton(
+                  onPressed: () => context.push('/settings'),
+                  child: const Text('Go to settings'),
+                ),
               ],
             ),
           ),
@@ -31,7 +36,11 @@ abstract final class IdreRouter {
       ),
       GoRoute(
         path: '/brand-showcase',
-        builder: (BuildContext context, GoRouterState state) => const IdreBrandShowcasePage(),
+        builder: (context, state) => const IdreBrandShowcasePage(),
+      ),
+      GoRoute(
+        path: '/settings',
+        builder: (context, state) => const SettingsScreen(),
       ),
     ],
   );

@@ -1,5 +1,6 @@
+import 'package:equatable/equatable.dart';
 import 'package:hydrated_bloc/hydrated_bloc.dart';
-import 'package:meta/meta.dart';
+import 'package:material_ui/material_ui.dart';
 
 part 'settings_state.dart';
 
@@ -10,6 +11,16 @@ class SettingsCubit extends HydratedCubit<SettingsState> {
   /// Turns the animated splash screen on or off. It takes effect at the next start of the app.
   void updateIsSplashScreenEnabled({required bool isSplashScreenEnabled}) {
     emit(state.copyWith(isSplashScreenEnabled: isSplashScreenEnabled));
+  }
+
+  /// Updates the theme mode of the app. It takes effect immediately.
+  void updateThemeMode({required ThemeMode themeMode}) {
+    emit(state.copyWith(themeMode: themeMode));
+  }
+
+  /// Updates the theme mode of the app to have a pure black background. It takes effect immediately.
+  void updateIsPureBlack({required bool isPureBlack}) {
+    emit(state.copyWith(isPureBlack: isPureBlack));
   }
 
   @override
